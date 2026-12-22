@@ -1,0 +1,44 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #0b1626;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  display: flex; align-items: center; justify-content: center;
+  min-height: 100vh; overflow: hidden;
+}
+#stage { position: relative; width: min(1280px, 100vw); }
+#game {
+  display: block; width: 100%; height: auto; border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .65), 0 0 0 3px #1d3350;
+  background: #123;
+}
+#overlay {
+  position: absolute; inset: 0; display: flex;
+  align-items: center; justify-content: center;
+  background: radial-gradient(ellipse at 50% 38%, rgba(10,22,40,.18), rgba(6,12,24,.72));
+  border-radius: 14px;
+}
+#overlay.hidden { display: none; }
+#panel {
+  text-align: center; color: #fdf6e3; max-width: 620px; padding: 28px 36px;
+  background: rgba(10, 24, 44, .82); border: 2px solid #f2b544;
+  border-radius: 18px; box-shadow: 0 18px 50px rgba(0,0,0,.55);
+}
+#title {
+  font-size: 54px; line-height: 1.02; letter-spacing: 2px; color: #ffd97a;
+  text-shadow: 0 3px 0 #b25b1e, 0 8px 22px rgba(0,0,0,.6);
+}
+#tagline { margin: 14px 0 16px; font-size: 17px; line-height: 1.45; color: #e8eef7; }
+#controls {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 7px 18px;
+  font-size: 14.5px; color: #c9d8ec; margin-bottom: 20px; text-align: left;
+}
+#controls b { color: #ffd97a; }
+#startBtn {
+  font: inherit; font-size: 21px; font-weight: 800; letter-spacing: 1.5px;
+  color: #2a1602; background: linear-gradient(#ffd97a, #f2a93b);
+  border: 0; border-radius: 999px; padding: 13px 44px; cursor: pointer;
+  box-shadow: 0 6px 0 #b25b1e, 0 12px 24px rgba(0,0,0,.45);
+}
+#startBtn:hover { filter: brightness(1.07); }
+#startBtn:active { transform: translateY(4px); box-shadow: 0 2px 0 #b25b1e; }
+#hint { margin-top: 15px; font-size: 13.5px; color: #9fb4cf; line-height: 1.4; }

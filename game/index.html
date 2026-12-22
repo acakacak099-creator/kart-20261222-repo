@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Cove Grand Prix — a kart racer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="overlay">
+    <div id="panel">
+      <h1 id="title">LANTERN COVE<br>GRAND PRIX</h1>
+      <p id="tagline">Eight karts. Three laps at dusk. One crooked shortcut
+        across the dock planks — find it, drift it, boost home.</p>
+      <div id="controls">
+        <span><b>W A S D / Arrows</b> drive</span>
+        <span><b>Shift</b> drift (hold, then release for boost)</span>
+        <span><b>Space / Click</b> use item</span>
+        <span><b>P</b> pause &nbsp; <b>M</b> mute</span>
+      </div>
+      <button id="startBtn">START RACE</button>
+      <p id="hint">Grab the glowing item boxes. Trailing racers draw stronger
+        items — a race is never over until the lanterns dim.</p>
+    </div>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
